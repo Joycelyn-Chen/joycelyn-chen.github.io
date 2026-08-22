@@ -1,44 +1,354 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jing-Wen (Joycelyn Chen) - Machine Learning Engineer | AI Optimist</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <nav>
-        <div class="container">
-            <div class="logo">Joycelyn Chen</div>
-            <ul class="nav-links">
-                <li><a href="#" onclick="loadPage('home')" class="active">Home</a></li>
-                <li><a href="#" onclick="loadPage('cv')">CV</a></li>
-                <li><a href="#" onclick="loadPage('publications')">Publications</a></li>
-                <li><a href="#" onclick="loadPage('projects')">Projects</a></li>
-                <li><a href="#" onclick="loadPage('blog')">Blog</a></li>
-                <li><a href="#" onclick="loadPage('interests')">Interests</a></li>
-            </ul>
-        </div>
-    </nav>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jing-Wen (Joycelyn) Chen</title>
+    <meta name="author" content="Jing-Wen Chen">
+    <meta name="description" content="Jing-Wen (Joycelyn) Chen — Computer Science PhD student working on computer vision, video object segmentation, and machine learning for scientific discovery.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css">
+  </head>
 
-    <main>
-        <div class="container">
-            <div id="content">
-                <!-- Content will be loaded here -->
-            </div>
-        </div>
+  <body>
 
-        <div class="footer">
-            <div class="container">
-                <p>&copy; 2024 Joycelyn Chen. All rights reserved. | Connect with me on 
-                    <a href="https://linkedin.com/in/joycelyn-chen" target="_blank">LinkedIn</a> 
-                    and 
-                    <a href="https://github.com/Joycelyn-Chen" target="_blank">GitHub</a>
-                </p>
-            </div>
-        </div>
-    </main>
+    <!-- ================= Header ================= -->
+    <header class="header">
+      <div class="bio">
+        <p class="name">
+          Jing-Wen (Joycelyn) Chen
+          <!-- Optional: <span class="zh">your name in Chinese</span> -->
+        </p>
 
-    <script src="scripts.js"></script>
-</body>
+        <p>
+          I am an incoming PhD student in the Department of Electrical Engineering at
+          <a href="https://www.ntu.edu.tw/">National Taiwan University</a>, where I will
+          join the <a href="https://nturll.netlify.app/about">Robot Learning Lab</a>,
+          advised by <a href="https://shaohua0116.github.io">Shao-Hua Sun</a>. My research
+          focuses on building general-purpose robotic systems that can understand the
+          physical world and perform complex, long-horizon tasks in everyday environments —
+          particularly leveraging large-scale foundation models to advance robot
+          perception, reasoning, and decision-making toward capable, adaptable embodied AI.
+        </p>
+
+        <p>
+          I completed my MSc in Computer Science at the
+          <a href="https://www.ubc.ca/">University of British Columbia</a> (Okanagan),
+          where I was advised by
+          <a href="https://cmps.ok.ubc.ca/about/contact/alex-hill/">Alex S. Hill</a> and
+          <a href="https://cmps.ok.ubc.ca/about/contact/mohamed-shehata/">Mohamed S. Shehata</a>
+          and worked on computer vision for scientific discovery — most recently 3D
+          transformer segmentation of supernova-driven superbubbles in the interstellar
+          medium, which grew into a first-author paper in <em>The Astrophysical Journal</em>.
+          Before that, I earned my BSc in Computer Science at National Chi Nan University,
+          Taiwan, where I worked on multi-object detection and tracking and facial
+          recognition systems.
+        </p>
+
+        <p class="links">
+          <a href="mailto:joycelyn.jw.chen@gmail.com">Email</a> &nbsp;/&nbsp;
+          <a href="https://scholar.google.com/citations?user=UiGhGIYAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
+          <a href="https://github.com/Joycelyn-Chen">GitHub</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/joycelyn-chen">LinkedIn</a>
+          &nbsp;/&nbsp; <a href="media/CV.pdf">CV</a>
+        </p>
+      </div>
+
+      <div class="portrait">
+        <img src="media/profile.jpg" alt="Jing-Wen (Joycelyn) Chen">
+      </div>
+    </header>
+
+
+
+    <section class="logos">
+      <div><img src="media/ntu-logo.jpg" alt="National Taiwan University"><p>NTU</p></div>
+      <div><img src="media/ubc-logo.jpg" alt="University of British Columbia"><p>UBC</p></div>
+      <div><img src="media/nycu-logo.svg" alt="National Yang Ming Chiao Tung University"><p>NYCU</p></div>
+      <div><img src="media/ncnu-logo.jpg" alt="National Chi Nan University"><p>NCNU</p></div>
+    </section>
+
+    <!-- ================= News ================= -->
+    <section id="news">
+      <h2>News</h2>
+      <div class="news-box">
+        <table>
+          <tbody>
+            <tr>
+              <th scope="row">Mar 2026</th>
+              <td>Our superbubble segmentation paper is published in
+                <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ae5a26"><em>The Astrophysical Journal</em></a> 🎉</td>
+            </tr>
+            <tr>
+              <th scope="row">Nov 2025</th>
+              <td>Released <a href="https://github.com/Joycelyn-Chen/AstroUNETR">AstroUNETR</a>,
+                the open-source codebase behind the paper.</td>
+            </tr>
+            <tr>
+              <th scope="row">2025</th>
+              <td>Graduated with an MSc in Computer Science from UBC Okanagan 🎓</td>
+            </tr>
+            <tr>
+              <th scope="row">2025</th>
+              <td><em>Astro-VOS</em> presented at the International Telecommunications
+                Conference (ITC-Egypt 2025).</td>
+            </tr>
+            <tr>
+              <th scope="row">Jan 2023</th>
+              <td>Our multi-vehicle tracking paper appeared at IEEE ICCE 2023.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= Research ================= -->
+    <section id="research">
+      <h2>Research</h2>
+      <p>
+        I am interested in developing physically intelligent robot systems, with a focus on robot
+        vision, perception, manipulation, and robot learning. My work emphasizes interactive perception 
+        and utilizing VLMs to enable general-purpose robots to perform long-horizon tasks.
+      </p>
+    </section>
+
+    <div class="papers">
+
+      <article class="entry selected">
+        <div class="thumb">
+          <img src="media/thumb-superbubble.svg" alt="Superbubble segmentation">
+        </div>
+        <div class="body">
+          <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ae5a26">
+            <span class="papertitle">Segmenting Superbubbles in a Simulated Multiphase Interstellar Medium Using Computer Vision</span>
+          </a>
+          <br>
+          <strong>Jing-Wen Chen</strong>, Alex S. Hill, Anna Ordog, Rebecca A. Booth, Mohamed S. Shehata
+          <br>
+          <span class="venue">The Astrophysical Journal, 2026</span>
+          <br>
+          <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ae5a26">journal</a> /
+          <a href="https://arxiv.org/abs/2603.27741">arXiv</a> /
+          <a href="https://github.com/Joycelyn-Chen/AstroUNETR">code</a>
+          <p>
+            We use 3D transformer models to segment and track superbubbles in
+            magnetohydrodynamic simulations of the supernova-driven interstellar medium,
+            replacing hand-tuned rule-based detection. The resulting masks let us follow a
+            single bubble's growth, energy retention, and interaction with the surrounding
+            medium across its full evolution.
+          </p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="thumb">
+          <img src="media/thumb-astrovos.svg" alt="Video object segmentation for supernova tracking">
+        </div>
+        <div class="body">
+          <a href="https://github.com/Joycelyn-Chen/Astro-VOS">
+            <span class="papertitle">Astro-VOS: Tracking Supernova Evolution Using Video Object Segmentation</span>
+          </a>
+          <br>
+          <strong>Jing-Wen Chen</strong>, Mohamed S. Shehata, Alex S. Hill
+          <br>
+          <span class="venue">International Telecommunications Conference (ITC-Egypt), 2025</span>
+          <br>
+          <a href="https://github.com/Joycelyn-Chen/Astro-VOS">code</a>
+          <p>
+            Treats a time series of simulation slices as video and adapts video object
+            segmentation to propagate a single annotated frame across the whole sequence,
+            making supernova remnant tracking possible with minimal manual labelling.
+          </p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="thumb">
+          <img src="media/thumb-thesis.svg" alt="3D volumetric segmentation">
+        </div>
+        <div class="body">
+          <a href="https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0449252">
+            <span class="papertitle">Automating Superbubble 3D Segmentation in a Multiphase Interstellar Medium Using Computer Vision</span>
+          </a>
+          <br>
+          <strong>Jing-Wen Chen</strong>
+          <br>
+          <span class="venue">MSc Thesis, University of British Columbia, 2025</span>
+          <br>
+          <a href="https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0449252">UBC Library</a> /
+          <a href="https://open.library.ubc.ca/media/stream/pdf/24/1.0449252/3">pdf</a>
+          <p>
+            My master's thesis: an end-to-end pipeline that takes raw MHD simulation
+            volumes to 3D superbubble masks and time-resolved measurements, including the
+            data preparation, model design, and evaluation protocol the later
+            publications build on.
+          </p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="thumb">
+          <img src="media/thumb-vehicle.svg" alt="Multi-vehicle detection and tracking">
+        </div>
+        <div class="body">
+          <span class="papertitle">Disentanglement-Based Multi-Vehicle Detection and Tracking for Gate-Free Parking Lot Management</span>
+          <br>
+          Chia-Hao Cheng, <strong>Jing-Wen Chen</strong>, Wei-Hao Su, Chung-Chi Huang
+          <br>
+          <span class="venue">IEEE International Conference on Consumer Electronics (ICCE), 2023</span>
+          <p>
+            A disentanglement-based approach to detecting and tracking multiple vehicles
+            in parking lot surveillance video, aimed at gate-free entry and exit
+            management.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- ================= Experience ================= -->
+    <section id="experience">
+      <h2>Experience</h2>
+    </section>
+
+    <div class="experience">
+
+      <article class="entry">
+        <div class="thumb logo">
+          <img src="media/ntu-logo.jpg" alt="National Taiwan University">
+        </div>
+        <div class="body">
+          <span class="papertitle">Team Lead</span> &mdash;
+          Active Exploration of Hidden Physical Properties in Unstructured Environments via Code Policies
+          <br>
+          <a href="https://nturll.netlify.app/about">Robot Learning Lab</a>, National Taiwan University
+          <br>
+          <em>Oct 2025 &ndash; Present</em>
+          <p>
+            Developing a curiosity-driven robot exploration framework to efficiently infer
+            hidden physical properties in unseen, unstructured environments for robust
+            task execution.
+          </p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="thumb logo">
+          <img src="media/ubc-logo.jpg" alt="University of British Columbia">
+        </div>
+        <div class="body">
+          <span class="papertitle">Team Lead</span> &mdash;
+          Supernovae 3D Segmentation and Tracking Using Computer Vision
+          <br>
+          <a href="https://cmps.ok.ubc.ca/">Department of Computer Science, Mathematics, Physics and Statistics</a>,
+          University of British Columbia, Okanagan
+          <br>
+          <em>Sep 2022 &ndash; May 2025</em>
+          <p>
+            Engineered a three-fold data pipeline to iteratively construct a superbubble
+            dataset, enabling precise segmentation and tracking of superbubble morphology
+            and evolution via video object segmentation (Astro-VOS) and 3D instance
+            segmentation (Astro-UNETR). Applied these methods to study superbubble
+            evolution in 3D magnetohydrodynamic simulations, refining our understanding of
+            the solar neighborhood's history; presented findings at CASCA 2023
+            (Penticton), ECCV 2024 (Milan), and CVPR 2025 (Nashville). Published the
+            Astro-UNETR data loader and training scripts as an open-source PyPI package,
+            enabling third-party use in other astro-CV projects.
+          </p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="thumb logo">
+          <img src="media/nycu-logo.svg" alt="National Yang Ming Chiao Tung University">
+        </div>
+        <div class="body">
+          <span class="papertitle">Disentanglement-Based Multi-Vehicle Tracking for Gate-Free Parking Lot Management</span>
+          <br>
+          National Yang Ming Chiao Tung University, Taiwan
+          <br>
+          <em>Feb 2022 &ndash; Jul 2022</em>
+          <p>
+            Enhanced multi-object tracking for parking-lot applications by coupling the
+            YOLOv5 detection model with the DeepSORT tracking algorithm, and implemented
+            GMM-based background subtraction to reduce ID switching during occlusions,
+            improving tracking accuracy by 10%. Trained, tested, and deployed the system
+            on real-world parking-lot video, contributing to a paper published at IEEE
+            ICCE 2023.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- ================= Projects ================= -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>
+        Selected code from my research and side work. More on
+        <a href="https://github.com/Joycelyn-Chen">GitHub</a>.
+      </p>
+      <ul class="award-list">
+        <li>
+          <a href="https://github.com/Joycelyn-Chen/AstroUNETR"><strong>AstroUNETR</strong></a>
+          &mdash; 3D UNETR-based segmentation pipeline for superbubbles in MHD
+          simulations; the reference implementation for the ApJ paper. <em>Python, PyTorch, MONAI</em>
+        </li>
+        <li>
+          <a href="https://github.com/Joycelyn-Chen/Astro-VOS"><strong>Astro-VOS</strong></a>
+          &mdash; video object segmentation adapted to astrophysical time series for
+          tracking supernova remnants from a single annotated frame. <em>Python, PyTorch</em>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= Awards ================= -->
+    <!-- TODO: I could not verify any awards, so this section is commented out.
+         Fill in your own entries and uncomment it.
+
+    <section id="awards">
+      <h2>Awards &amp; Recognitions</h2>
+      <ul class="award-list">
+        <li><strong>Year</strong> &mdash; Award name, granting institution</li>
+      </ul>
+    </section>
+    -->
+
+    <!-- ================= Interests ================= -->
+    <section id="interests">
+      <h2>Beyond Research</h2>
+      <div class="interests">
+        <div>
+          <h3>Mindfulness</h3>
+          <p>A steady meditation practice — how I stay grounded and clear-headed through a
+            fast-moving field.</p>
+        </div>
+        <div>
+          <h3>Reading</h3>
+          <p>Cognitive science, and the philosophical questions that come with building
+            intelligent systems.</p>
+        </div>
+        <div>
+          <h3>Outdoors</h3>
+          <p>Hiking and photography — the Okanagan is a good place for both.</p>
+        </div>
+        <div>
+          <h3>Making things</h3>
+          <p>Chess, cooking my way through other people's cuisines, and the occasional
+            hackathon.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        &copy; 2026 Jing-Wen (Joycelyn) Chen &nbsp;·&nbsp;
+        Design adapted from a
+        <a href="https://github.com/jonbarron/website">common academic template</a>.
+      </p>
+    </footer>
+
+  </body>
 </html>

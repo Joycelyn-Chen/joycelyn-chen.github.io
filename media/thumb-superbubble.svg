@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Superbubble segmentation thumbnail">
+  <defs>
+    <radialGradient id="sb" cx="45%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#3b2a5a"/><stop offset="60%" stop-color="#171a2e"/><stop offset="100%" stop-color="#0b0d18"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#sb)"/>
+  <g fill="#fff" opacity=".55">
+    <circle cx="18" cy="24" r="1"/><circle cx="132" cy="18" r="1.2"/><circle cx="146" cy="96" r="1"/>
+    <circle cx="30" cy="132" r="1.1"/><circle cx="104" cy="142" r="1"/><circle cx="66" cy="14" r="0.9"/>
+  </g>
+  <path d="M78 32c26 2 44 20 42 46-2 27-24 47-48 44C46 119 30 98 33 72 36 48 55 30 78 32Z" fill="none" stroke="#f09228" stroke-width="2.5"/>
+  <path d="M78 32c26 2 44 20 42 46-2 27-24 47-48 44C46 119 30 98 33 72 36 48 55 30 78 32Z" fill="#f09228" opacity=".16"/>
+  <path d="M76 48c16 1 27 13 26 29-1 17-15 29-30 27-15-2-25-15-23-31 2-15 13-26 27-25Z" fill="none" stroke="#7fd3ff" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="74" cy="76" r="4" fill="#ffe08a"/>
+  <circle cx="92" cy="96" r="2.5" fill="#ffe08a" opacity=".8"/>
+</svg>

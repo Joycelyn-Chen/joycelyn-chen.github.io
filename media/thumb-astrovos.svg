@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Video object segmentation thumbnail">
+  <rect width="160" height="160" fill="#101426"/>
+  <g>
+    <rect x="12" y="16" width="88" height="60" rx="3" fill="#1b2440" stroke="#33406b"/>
+    <rect x="24" y="50" width="88" height="60" rx="3" fill="#1f2a4c" stroke="#3c4a7a"/>
+    <rect x="36" y="84" width="88" height="60" rx="3" fill="#24315a" stroke="#4a5a90"/>
+  </g>
+  <circle cx="56" cy="46" r="11" fill="#7fd3ff" opacity=".45"/>
+  <circle cx="68" cy="80" r="15" fill="#7fd3ff" opacity=".5"/>
+  <circle cx="80" cy="114" r="19" fill="#7fd3ff" opacity=".55"/>
+  <g fill="none" stroke="#f09228" stroke-width="1.8">
+    <rect x="43" y="33" width="26" height="26"/>
+    <rect x="51" y="63" width="34" height="34"/>
+    <rect x="59" y="93" width="42" height="42"/>
+  </g>
+</svg>
