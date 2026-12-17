@@ -48,7 +48,7 @@ document.querySelectorAll('.paper').forEach((paper) => {
 });
 
 // Visitor counting (GoatCounter). Nothing is sent until a site code is filled in.
-const GOATCOUNTER_CODE = '';
+const GOATCOUNTER_CODE = 'joycelyn-chen';
 if (GOATCOUNTER_CODE && location.hostname.endsWith('github.io')) {
   const counter = document.createElement('script');
   counter.async = true;
