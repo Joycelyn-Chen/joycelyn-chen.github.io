@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visitor statistics · Jing-Wen (Joycelyn) Chen</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍮</text></svg>">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script>
+    var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
+    document.documentElement.dataset.theme = (saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  </script>
+  <script src="https://www.gstatic.com/charts/loader.js"></script>
+  <script src="stats.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <nav><a href="index.html">← Back to homepage</a></nav>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch between day and night mode">
+      <span class="icon-moon" aria-hidden="true">🌙</span><span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
+  </header>
+  <main class="wrap">
+    <h1>Visitor statistics</h1>
+    <p id="status" class="stat-status">Loading…</p>
+    <div id="dashboard" hidden>
+      <div class="filters" role="group" aria-label="Time range">
+        <button type="button" data-range="7d" aria-pressed="false">Last 7 days</button>
+        <button type="button" data-range="30d" aria-pressed="false">Last 30 days</button>
+        <button type="button" data-range="all" aria-pressed="true">All time</button>
+      </div>
+      <div class="tiles">
+        <div><small>Visits</small><strong id="total">0</strong></div>
+        <div><small>Countries / regions</small><strong id="countries">0</strong></div>
+        <div><small>Continents</small><strong id="continents">0</strong></div>
+      </div>
+      <section class="section"><h2>Map</h2><div id="map"></div></section>
+      <section class="section"><h2>By continent</h2><ul id="by-continent" class="bars"></ul></section>
+      <section class="section"><h2>By country / region</h2><ul id="by-country" class="bars"></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer wrap"><p>Aggregate counts only. Location is where a visit came from, not the visitor's nationality.</p></footer>
+</body>
+</html>

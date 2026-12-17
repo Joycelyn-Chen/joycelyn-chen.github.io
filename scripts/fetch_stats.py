@@ -1,0 +1,42 @@
+"""Download aggregate visitor counts by country from GoatCounter into visitors.json."""
+import datetime as dt
+import json
+import os
+import re
+import time
+import urllib.parse
+import urllib.request
+
+code = re.search(r"GOATCOUNTER_CODE = '([a-z0-9-]*)'", open("script.js").read()).group(1)
+token = os.environ.get("GOATCOUNTER_TOKEN", "")
+if not code or not token:
+    print("Skipping: set GOATCOUNTER_CODE in script.js and the GOATCOUNTER_TOKEN secret first.")
+    raise SystemExit(0)
+
+
+def locations(start, end):
+    rows, offset = [], 0
+    while True:
+        query = urllib.parse.urlencode({"start": start, "end": end, "limit": 100, "offset": offset})
+        request = urllib.request.Request(
+            f"https://{code}.goatcounter.com/api/v0/stats/locations?{query}",
+            headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.load(response)
+        page = data.get("stats") or []
+        rows += [{"code": r.get("id", ""), "name": r.get("name", ""), "count": r["count"]} for r in page]
+        time.sleep(0.5)  # stay under the API rate limit
+        if not data.get("more") or not page:
+            return rows
+        offset += len(page)
+
+
+now = dt.datetime.now(dt.timezone.utc).replace(minute=0, second=0, microsecond=0)
+fmt = "%Y-%m-%dT%H:%M:%SZ"
+end = now.strftime(fmt)
+ranges = {"all": "2026-01-01T00:00:00Z"}
+ranges.update({k: (now - dt.timedelta(days=n)).strftime(fmt) for k, n in (("30d", 30), ("7d", 7))})
+
+with open("visitors.json", "w") as out:
+    json.dump({"updated": end, "ranges": {k: locations(v, end) for k, v in ranges.items()}}, out)
