@@ -4,6 +4,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -14,6 +15,23 @@ if not code or not token:
     raise SystemExit(0)
 
 
+def fetch(request, attempts=5):
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")[:300]
+            print(f"HTTP {e.code} from GoatCounter (attempt {attempt}/{attempts}): {body}")
+            if e.code not in (429, 500, 502, 503, 504) or attempt == attempts:
+                raise SystemExit(f"Failed: HTTP {e.code}. 401/403 = check GOATCOUNTER_TOKEN; 404 = check site code.")
+        except (urllib.error.URLError, TimeoutError) as e:
+            print(f"Network error (attempt {attempt}/{attempts}): {e}")
+            if attempt == attempts:
+                raise SystemExit("Failed: could not reach GoatCounter.")
+        time.sleep(5 * attempt)
+
+
 def locations(start, end):
     rows, offset = [], 0
     while True:
@@ -22,8 +40,7 @@ def locations(start, end):
             f"https://{code}.goatcounter.com/api/v0/stats/locations?{query}",
             headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
         )
-        with urllib.request.urlopen(request, timeout=30) as response:
-            data = json.load(response)
+        data = fetch(request)
         page = data.get("stats") or []
         rows += [{"code": r.get("id", ""), "name": r.get("name", ""), "count": r["count"]} for r in page]
         time.sleep(0.5)  # stay under the API rate limit
