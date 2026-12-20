@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Misc · Jing-Wen (Joycelyn) Chen</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍮</text></svg>">
+  <meta name="author" content="Jing-Wen Chen">
+  <meta name="description" content="Outside of work: songs Jing-Wen (Joycelyn) Chen wrote and plays on guitar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script>
+    // Set the theme before first paint so the page never flashes.
+    (function () {
+      var saved;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <script src="script.js?v=2" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav><a href="index.html">← Back to homepage</a></nav>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch between day and night mode">
+      <span class="icon-moon" aria-hidden="true">🌙</span><span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
+  </header>
+
+  <main class="wrap" id="misc">
+    <h1>Misc</h1>
+    <p class="misc-intro">I enjoy playing guitar and writing songs on the side. Here are some songs I wrote for my nephew.</p>
+    <div class="videos">
+      <figure>
+        <iframe src="https://www.youtube-nocookie.com/embed/YX6C_aCjoNQ" title="[Ethan's Diary] 米其林寶寶" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+        <figcaption><a href="https://www.youtube.com/watch?v=YX6C_aCjoNQ">[Ethan's Diary] 米其林寶寶</a></figcaption>
+      </figure>
+      <figure>
+        <iframe src="https://www.youtube-nocookie.com/embed/TcI2o29XtCE" title="[Ethan's Diary] 我要一歲了" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+        <figcaption><a href="https://www.youtube.com/watch?v=TcI2o29XtCE">[Ethan's Diary] 我要一歲了</a></figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© 2026 Jing-Wen (Joycelyn) Chen</p>
+    <p>Inspired by <a href="https://fuenyang1127.github.io/">Fu-En Yang</a>, <a href="https://tripled0232.github.io/">Oscar Lin</a> and <a href="https://borueihuang.com/">Bo-Ruei Huang</a>.</p>
+    <p><a href="stats.html">Visitor statistics</a></p>
+  </footer>
+</body>
+</html>

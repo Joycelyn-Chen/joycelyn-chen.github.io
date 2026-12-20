@@ -57,9 +57,5 @@ if (GOATCOUNTER_CODE && location.hostname.endsWith('github.io')) {
   document.body.appendChild(counter);
 }
 
-// Songs (YouTube embeds) stay hidden until the visitor opens the Misc tab
-const songs = document.getElementById('songs');
-const showSongs = () => { songs.hidden = false; };
-document.querySelectorAll('a[href="#misc"]').forEach((link) => link.addEventListener('click', showSongs));
-window.addEventListener('hashchange', () => { if (location.hash === '#misc') showSongs(); });
-if (location.hash === '#misc') showSongs();
+// The songs moved to their own page; keep old #misc links working
+if (location.hash === '#misc') location.replace('misc.html');
