@@ -56,3 +56,10 @@ if (GOATCOUNTER_CODE && location.hostname.endsWith('github.io')) {
   counter.dataset.goatcounter = `https://${GOATCOUNTER_CODE}.goatcounter.com/count`;
   document.body.appendChild(counter);
 }
+
+// Songs (YouTube embeds) stay hidden until the visitor opens the Misc tab
+const songs = document.getElementById('songs');
+const showSongs = () => { songs.hidden = false; };
+document.querySelectorAll('a[href="#misc"]').forEach((link) => link.addEventListener('click', showSongs));
+window.addEventListener('hashchange', () => { if (location.hash === '#misc') showSongs(); });
+if (location.hash === '#misc') showSongs();
