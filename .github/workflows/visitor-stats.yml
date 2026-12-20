@@ -10,7 +10,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/fetch_stats.py
+      - id: fetch
+        continue-on-error: true
+        run: python3 scripts/fetch_stats.py
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+      - if: steps.fetch.outcome == 'failure'
+        name: Retry once after 10 minutes
+        run: |
+          sleep 600
+          python3 scripts/fetch_stats.py
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
       # Publish to a data-only branch so main's history stays clean

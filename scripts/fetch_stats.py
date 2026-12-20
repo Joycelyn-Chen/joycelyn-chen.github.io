@@ -15,6 +15,12 @@ if not code or not token:
     raise SystemExit(0)
 
 
+def fail(message):
+    # ::error:: shows up as a public annotation on the run page
+    print(f"::error title=GoatCounter fetch failed::{message}")
+    raise SystemExit(message)
+
+
 def fetch(request, attempts=5):
     for attempt in range(1, attempts + 1):
         try:
@@ -24,11 +30,11 @@ def fetch(request, attempts=5):
             body = e.read().decode("utf-8", "replace")[:300]
             print(f"HTTP {e.code} from GoatCounter (attempt {attempt}/{attempts}): {body}")
             if e.code not in (429, 500, 502, 503, 504) or attempt == attempts:
-                raise SystemExit(f"Failed: HTTP {e.code}. 401/403 = check GOATCOUNTER_TOKEN; 404 = check site code.")
+                fail(f"HTTP {e.code}: {body[:150]!r}. 401/403 = check GOATCOUNTER_TOKEN; 404 = check site code.")
         except (urllib.error.URLError, TimeoutError) as e:
             print(f"Network error (attempt {attempt}/{attempts}): {e}")
             if attempt == attempts:
-                raise SystemExit("Failed: could not reach GoatCounter.")
+                fail(f"could not reach GoatCounter: {e}")
         time.sleep(5 * attempt)
 
 
